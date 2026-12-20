@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/cover.png" alt="@tgstack/telegram-client" width="100%" />
 </p>
-<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/telegram-client: sleek floating mobile glass UI frame with glowing sky-blue Telegram Mini App viewport safe-area guides, theme color swatches, and haptic pulse waves on a deep charcoal #0B0F17 background, crisp developer aesthetic -->
+<!-- COVER_IMAGE_PROMPT: Apple-style minimalist product hero cover (16:9, 1600x900) on a clean #F5F5F7 off-white background: centered bold tight-tracked SF Pro sans-serif title "@tgstack/telegram-client" in #1D1D1F with subtle #86868B subtitle "Typed Mini App WebApp client", and below it a sleek minimalist vector smartphone silhouette with clean safe-area inset guides and a #0071E3 Apple blue accent pill, generous whitespace -->
 
 # @tgstack/telegram-client
 
